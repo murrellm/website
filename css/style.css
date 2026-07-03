@@ -1,0 +1,49 @@
+/* Tables */
+table, th, td {
+    border: 1px solid #333;
+    border-collapse: collapse;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #333;
+    padding: 12px 0;
+    text-align: center;
+}
+
+#darkModeButton {
+    position: absolute;
+    right: 10px;
+}
+
+/* Normalise positioning of dark mode button */
+header {
+    position: relative;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    margin: 0 4px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+/* Dark mode */
+.dark-mode {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+}
+
+.dark-mode nav {
+    background-color: #111;
+}
+
+/* Fix unreadable table in dark mode */
+.dark-mode table, .dark-mode th, .dark-mode td {
+    border-color: #555;
+}

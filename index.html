@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Home - Marcus's Website</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+        <header>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+                <a href="#" id="darkModeButton">Dark Mode</a>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Hey, I'm Marcus!</h1>
+
+            <h2>Intro</h2>
+            <p>This website is part of a determination of my competency for my Certificate III in Information Technology.</p>
+            <p>I'm interested in programming, particularly Python and Lua for their simplicity, and C++/C when I need more control or something to be more performant, but I'm way less experienced in C++/C than I am Python or Lua.</p>
+        
+            <h2>Site gimmicks</h2>
+            <p>There's a button in the top right to toggle Dark Mode in case the glaring white of this page is blinding you (I need to use JavaScript to demonstrate competency, two birds with one stone).</p>
+            <p>Below is a little table of some programming languages I've used before, and what I believe their pros and cons are.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Language</th>
+                        <th>Pros</th>
+                        <th>Cons</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            Python
+                            <img src="images/python-logo.png" alt="Python logo" width="24" height="24">
+                        </td>
+                        <td>Very readable, great library, cross-platform, beginner friendly.</td>
+                        <td>SLOW, interpreted. GIL limits threading</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Lua
+                            <img src="images/lua-logo.png" alt="Lua logo" width="24" height="24">
+                        </td>
+                        <td>Lightweight and fast, interpreted, easy to learn, alike Python in ways.</td>
+                        <td>Only tables, no data structures. Also, arrays start at 1 instead of 0, why, Lua?</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            C++
+                            <img src="images/cpp-logo.png" alt="C plus plus logo" width="24" height="24">
+                        </td>
+                        <td>Fast, compiled, full memory control, no GC</td>
+                        <td>Complex to learn and memory unsafety. Compilation is slow as well.</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Assembly (never again)
+                            <img src="images/assembly-logo.jpg" alt="Assembly logo" width="24" height="24">
+                        </td>
+                        <td>Insanely fast, ultimate control.</td>
+                        <td>Raw instructions, can barely write anything lengthy, that about sums it up.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+
+        <script src="scripts/script.js"></script>
+    </body>
+</html>

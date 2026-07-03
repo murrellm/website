@@ -1,0 +1,7 @@
+This is a short written explanation for the website I created as per the demonstration of competency for my ICT Tafe course.
+
+The purpose of this website is to demonstrate that I am competent against units ICTPRG302 and ICTWEB304.
+The website includes some information about me, my interests, the projects I have worked on, my opinions on different programming languages I have tried, and a place to contact me.
+In terms of legislative requirements, the website is compliant with the Disability Discrimination Act 1992 and follows Web Content Accessibility Guidelines 2.1 standards. This includes providing alt text for all images displayed on my page, using semantic heading structures for screen reader compatibility, and ensuring sufficient color contrast between text and background elements. The dark mode feature I implemented also serves people that have visual sensitivities.
+The JavaScript feature I used in my website was a dark mode button, which simply flips the colour scheme from white to matte black. Technically, it toggles a "dark-mode" CSS class on the page body and also updates the button text in accordance with the current state of dark mode.
+The website was tested in three browsers, Safari, Firefox and Chrome (WebKit, Gecko, Blink), where navigation links were checked, dark mode was verified, and page consistency between browsers was verified as well.

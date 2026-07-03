@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Projects - Marcus's Website</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+        <header>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+                <a href="#" id="darkModeButton">Dark Mode</a>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Projects</h1>
+
+            <h2>Car OBD ESP32 Data Logger</h2>
+            <p>This is a project I started about three weeks ago now. What it does is every time my car starts, an ESP32 Dev Module that is sitting in my car's center console boots up and attempts to establish a Wi-Fi connection with an OBD ELM327 device that is plugged into my car, which gives data about the car's metrics over TCP requests. It collects the speed, RPM, ambient temp, coolant temp, engine load, short term fuel trim, long term fuel trim, timing advance, intake air temp, barometric pressure, fuel rail pressure, control module voltage, and a few other small things. This flurry of data is used to determine whether my car is healthy, being a 2015 Volkswagen with 200,000kms+, I believe it is necessary... With the data that it collects, it saves it to an SD card marked with the date - if it boots up and finds any marked files that are over a day old, it sends them over my Wi-Fi (brief excursion from OBD WIFI) via LAN to my Raspberry Pi where it is ingested and saved into a massive database, which is then analysed by Artifical Intelligence (LLM) weekly to spot any things to worry about. I've had a lot of fun with this project and the fact that it's for a greater good is a big ROI for me.</p>
+            
+            <h2>Various Chinese delivery site package trackers</h2>
+            <p>When I order things directly from China (cutting out the Western middleman), the packages are typically dealt with by uncommon couriers that are not featured on mainstream package tracking sites, but have their own tracking site that is mostly in Chinese. I took this dilemma into my own hands by creating numerous Python scripts that would either query their tracking API directly every hour or fallback to querying the site's HTML directly (some deliver plain HTML with the tracking status, no API utilised at all) to check for any updates and notify me via an open software called Ntfy.</p>
+        
+            <h2>Home server stack</h2>
+            <p>I have a number of things self-hosted on my home network. I won't go into what they actually are, but it required a lot of setting up. DNS configuration, opting out of CGNAT, installing Linux distros, investing in server hardware, installing different Docker images and configuring them, lots of Linux networking (Tailscale, iptables). I would consider it a whole project in itself.</p>
+        </main>
+
+        <script src="scripts/script.js"></script>
+    </body>
+</html>
